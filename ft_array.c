@@ -12,27 +12,6 @@ void	ft_init_array(int *array)
 	}
 }
 
-void	ft_print_array(int *array)
-{
-	int	i;
-
-	i = 0;
-	while (i < TOTAL_NUMEROS)
-	{
-		if ((i + 1) % 10 == 0)
-		{
-			ft_put_number(array[i]);
-			ft_put_message("\n");
-		}
-		else
-		{
-			ft_put_number(array[i]);
-			ft_put_message(" ");
-		}
-		i++;
-	}
-}
-
 void	ft_shuffle(int *array)
 {
 	int	j, temp;

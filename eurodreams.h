@@ -12,8 +12,13 @@
 # define MAX_SONHO 5
 # define MAX_CHAVES 1000
 
+typedef struct	s_chave
+{
+	int	numbers[NUMEROS_CHAVE];
+	int	dream;
+}	t_chave;
+
 void	ft_init_array(int *array);
-void	ft_print_array(int *array);
 void	ft_put_number(int n);
 int		ft_random(int min, int max);
 void	ft_shuffle(int *array);
